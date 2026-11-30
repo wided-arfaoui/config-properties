@@ -1,0 +1,12 @@
+build:
+  version: 2.0.1
+customers:
+  message: "welcome to iteam bank-customers GITL prod  apis"
+  contactDetails:
+    name: "wided arfaoui  Product owner"
+    mail: "widedarfaoui2002@gmail.com"
+  onCallSupport:
+    - (216)  123456 555
+    - (216) 569 584 999
+
+

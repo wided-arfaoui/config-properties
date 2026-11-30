@@ -1,0 +1,13 @@
+build:
+  version: 3.0.1
+customers:
+  message: "welcome to iteam bank-customers GITL QA  apis"
+  contactDetails:
+    name: "wided arfaoui  QA Leader"
+    mail: "widedarfaoui2002@gmail.com"
+  onCallSupport:
+    - (216)  123456 000
+    - (216) 569 584 111
+
+
+

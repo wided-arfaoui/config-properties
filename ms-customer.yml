@@ -1,0 +1,13 @@
+build:
+  version: 4.0.1
+customers:
+  message: "welcome to iteam bank-customers GITL test  apis"
+  contactDetails:
+    name: "wided arfaoui  Test inginner"
+    mail: "widedarfaoui2002@gmail.com"
+  onCallSupport:
+    - (216)  123456
+    - (216) 569 584
+
+
+
