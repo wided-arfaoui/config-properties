@@ -1,7 +1,7 @@
 build:
   version: 4.0.1
 customers:
-  message: "welcome to iteam bank-customers GITL test  apis"
+  message: "welcome to iteam bank-customers GIT test  apis"
   contactDetails:
     name: "wided arfaoui  Test inginner"
     mail: "widedarfaoui2002@gmail.com"
